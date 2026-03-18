@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ruthless VC - Brutally Honest Startup Evaluation
 
 A full-stack web application that provides comprehensive, brutally honest VC-style feedback on startup ideas using Claude AI.
@@ -168,3 +169,6 @@ For issues or questions:
 - ✅ Beautiful, production-grade UI with animations
 - ✅ Fully responsive design
 - ✅ Secure API key management
+=======
+# Pitch-Evaluation
+>>>>>>> d775c301d6dc30bf15c097380042c0d93632d51c
